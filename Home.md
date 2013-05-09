@@ -1,4 +1,7 @@
-Welcome to InspiredCity, "[Farmville](http://farmville.com/) in real life", a HTML5 webapp to encourage hyperlocal volunteering in local communities.
+InspiredCity Web App
+====================
+
+Welcome to **InspiredCity**, _"[Farmville](http://farmville.com/) in real life"_, a HTML5 webapp to encourage hyperlocal volunteering in local communities.
 
 * [2-minute Presentation](https://docs.google.com/presentation/d/1u3fmOotVN-4SkLnQbPnhAAPBHclD-tHWHtCn1HUEjmU/pub?start=false&loop=false&delayms=5000)
 * [2-page business case](https://docs.google.com/document/d/1QjoUJlIGHWEpaBh0ECT09W9JrpBfVXuNE-lzrTAmyAQ/pub)
