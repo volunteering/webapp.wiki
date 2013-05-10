@@ -12,6 +12,7 @@ All our data is stored by facebook _for free_; we have no desire to maintain a b
 ### from Javascript
 
 Good SDK examples:
+* [Video tour](https://developers.facebooklive.com/videos/59/publishing-open-graph-actions-using-the-javascript-sdk) of [Simon's Food App](/sicross/Simon-s-Food-App)
 * [Comprehensive working example](/fbsamples/web-hackbook)
 
 We use [Backbone.js](http://backbonejs.org/) as our [Model-View-Controller (MVC)](http://todomvc.com/) so all these seem like they could be useful:
