@@ -1,6 +1,6 @@
 ## Facebook Integration
 
-We are a [facebook App](https://developers.facebook.com/apps).
+We are a [facebook App](https://developers.facebook.com/apps/110412772419214/).
 
 We use [facebook](https://developers.facebook.com/docs/reference/api/) to
 [oAuth users](https://developers.facebook.com/docs/authentication),
@@ -11,7 +11,8 @@ All our data is stored by facebook _for free_; we have no desire to maintain a b
 
 ### from Javascript
 
-Good SDK examples:
+Good [Javascript SDK](https://developers.facebook.com/docs/reference/javascript/) examples:
+* [Hello World](https://developers.facebook.com/docs/guides/mobile/web/)
 * [Video tour](https://developers.facebooklive.com/videos/59/publishing-open-graph-actions-using-the-javascript-sdk) of [Simon's Food App](/sicross/Simon-s-Food-App)
 * [Comprehensive working example](/fbsamples/web-hackbook)
 
