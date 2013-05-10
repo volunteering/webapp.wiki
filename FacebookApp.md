@@ -1,0 +1,22 @@
+## Facebook Integration
+
+We are a [facebook App](https://developers.facebook.com/apps).
+
+We use [facebook](https://developers.facebook.com/docs/reference/api/) to
+[oAuth users](https://developers.facebook.com/docs/authentication),
+[store and retrieve](https://developers.facebook.com/docs/distribution_channels) [[GoodDeed]] 
+[open-graph](https://developers.facebook.com/docs/opengraph/tutorial/) objects in facebook
+and hold facebook conversations on each [[GoodDeed]].
+All our data is stored by facebook _for free_; we have no desire to maintain a backend of our own.
+
+### from Javascript
+
+Good SDK examples:
+* [Comprehensive working example](/fbsamples/web-hackbook)
+
+We use [Backbone.js](http://backbonejs.org/) as our [Model-View-Controller (MVC)](http://todomvc.com/) so all these seem like they could be useful:
+- [Intro to backbone worked examples](/timruffles/backbone-ga-class)
+- [Backbone.API.Facebook](/backbone-api/facebook)
+- [Offline local storage](/ask11/backbone-offline) (because mobiles are not always connected to the Internet)
+- [Infinite scrolling lists](/wyuenho/backbone-pageable)
+- [Parse](/ParsePlatform/Todo)
