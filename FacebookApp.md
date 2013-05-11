@@ -8,10 +8,10 @@ We use [facebook](https://developers.facebook.com/docs/reference/api/) to
 [open-graph](https://developers.facebook.com/docs/opengraph/tutorial/) objects in facebook
 and hold [facebook conversations](https://developers.facebook.com/docs/reference/plugins/comments/)
 on each [[GoodDeed]].
-All our data is stored by facebook _for free_; we have no desire to maintain a backend of our own:
+All our data is stored by facebook _for free_; we have no desire to maintain a backend of our own when we can benefit from these free tools:
 
 * The [[GoodDeeds]] can be moderated
-* The conversations can be moderated at http://developers.facebook.com/tools/comments
+* The conversations are moderated at http://developers.facebook.com/tools/comments/?id=110412772419214
 
 ### from Javascript
 
