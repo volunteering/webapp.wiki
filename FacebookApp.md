@@ -6,8 +6,12 @@ We use [facebook](https://developers.facebook.com/docs/reference/api/) to
 [oAuth users](https://developers.facebook.com/docs/authentication),
 [store and retrieve](https://developers.facebook.com/docs/distribution_channels) [[GoodDeed]] 
 [open-graph](https://developers.facebook.com/docs/opengraph/tutorial/) objects in facebook
-and hold facebook conversations on each [[GoodDeed]].
-All our data is stored by facebook _for free_; we have no desire to maintain a backend of our own.
+and hold [facebook conversations](https://developers.facebook.com/docs/reference/plugins/comments/)
+on each [[GoodDeed]].
+All our data is stored by facebook _for free_; we have no desire to maintain a backend of our own:
+
+* The [[GoodDeeds]] can be moderated
+* The conversations can be moderated at http://developers.facebook.com/tools/comments
 
 ### from Javascript
 
