@@ -4,16 +4,16 @@ We are a [facebook App](https://developers.facebook.com/apps/110412772419214/).
 
 We use [facebook](https://developers.facebook.com/docs/reference/api/) to
 [oAuth users](https://developers.facebook.com/docs/authentication),
-[store and retrieve](https://developers.facebook.com/docs/distribution_channels) [[GoodDeed]] 
+[store and retrieve](https://developers.facebook.com/docs/distribution_channels) [[Good Deed]] 
 [open-graph](https://developers.facebook.com/docs/opengraph/tutorial/) objects in facebook
 and hold [facebook conversations](https://developers.facebook.com/docs/reference/plugins/comments/)
-on each [[GoodDeed]].
-All our data is stored by facebook _for free_;
-we have no desire to maintain a backend of our own when we can benefit from these free
+on each [[Good Deed]].
+All our [data is stored by facebook](http://developers.facebook.com/docs/opengraph/using-object-api/)
+_for free_; we have no desire to maintain a backend of our own when we can benefit from these free
 [tools](http://developers.facebook.com/tools/):
 
-* [Moderate GoodDeeds](http://developers.facebook.com/tools/object-browser/?object_type_name=volunteeringuk%3Agood_deed&viewer_id=110412772419214)
-* [Moderate conversations about GoodDeeds](http://developers.facebook.com/tools/comments/?id=110412772419214)
+* [Moderate Good Deeds](http://developers.facebook.com/tools/object-browser/?object_type_name=volunteeringuk%3Agood_deed&viewer_id=110412772419214)
+* [Moderate conversations about Good Deeds](http://developers.facebook.com/tools/comments/?id=110412772419214)
 
 ### from Javascript
 
@@ -22,7 +22,7 @@ Good [Javascript SDK](https://developers.facebook.com/docs/reference/javascript/
 * [Video tour](https://developers.facebooklive.com/videos/59/publishing-open-graph-actions-using-the-javascript-sdk) of [Simon's Food App](/sicross/Simon-s-Food-App)
 * [Comprehensive working example](/fbsamples/web-hackbook)
 
-We use [Backbone.js](http://backbonejs.org/) as our [Model-View-Controller (MVC)](http://todomvc.com/) so all these seem like they could be useful:
+We might use [Backbone.js](http://backbonejs.org/) as our [Model-View-Controller (MVC)](http://todomvc.com/) so all these seem like they could be useful:
 - [Intro to backbone worked examples](/timruffles/backbone-ga-class)
 - [Backbone.API.Facebook](/backbone-api/facebook)
 - [Offline local storage](/ask11/backbone-offline) (because mobiles are not always connected to the Internet)
