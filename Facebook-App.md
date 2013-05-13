@@ -33,4 +33,5 @@ We might use [Backbone.js](http://backbonejs.org/) as our [Model-View-Controller
 
 ## Alternatives to evaluate
 
-Maybe we could use [Disqus](http://disqus.com/for-websites/awesome-ux) for our conversations instead?
+- Maybe we could use [Disqus](http://disqus.com/for-websites/awesome-ux) for our conversations instead?
+- [Programmable Web](http://www.programmableweb.com/api/facebook-graph) lists lots of other APIs
