@@ -28,8 +28,9 @@ We might use [Backbone.js](http://backbonejs.org/) as our [Model-View-Controller
 - [Backbone.API.Facebook](/backbone-api/facebook)
 - [Offline local storage](/ask11/backbone-offline) (because mobiles are not always connected to the Internet)
 - [Infinite scrolling lists](/wyuenho/backbone-pageable)
+- [bidirectional DOM bindings](/theironcook/Backbone.ModelBinder)
 - [Parse](/ParsePlatform/Todo)
 
-### Alternatives to evaluate
+## Alternatives to evaluate
 
 Maybe we could use [Disqus](http://disqus.com/for-websites/awesome-ux) for our conversations instead?
