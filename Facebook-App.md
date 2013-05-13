@@ -19,6 +19,7 @@ _for free_; we have no desire to maintain a backend of our own when we can benef
 
 Good [Javascript SDK](https://developers.facebook.com/docs/reference/javascript/) examples:
 * [Hello World](https://developers.facebook.com/docs/guides/mobile/web/)
+* [Example game](https://developers.facebook.com/docs/tutorials/canvas-games/)
 * [Video tour](https://developers.facebooklive.com/videos/59/publishing-open-graph-actions-using-the-javascript-sdk) of [Simon's Food App](/sicross/Simon-s-Food-App)
 * [Comprehensive working example](/fbsamples/web-hackbook)
 
