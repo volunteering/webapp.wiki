@@ -1,6 +1,6 @@
 ## Facebook Integration
 
-We are a [facebook App](https://developers.facebook.com/apps/110412772419214/).
+We are [facebook App](https://developers.facebook.com/apps/110412772419214/) 110412772419214
 
 We use [facebook](https://developers.facebook.com/docs/reference/api/) to
 [oAuth users](https://developers.facebook.com/docs/authentication),
@@ -12,7 +12,7 @@ All our [data is stored by facebook](http://developers.facebook.com/docs/opengra
 _for free_; we have no desire to maintain a backend of our own when we can benefit from these free
 [tools](http://developers.facebook.com/tools/):
 
-* [Moderate Good Deeds](http://developers.facebook.com/tools/object-browser/?object_type_name=volunteeringuk%3Agood_deed&viewer_id=110412772419214)
+* [Moderate Good Deeds](http://developers.facebook.com/tools/object-browser/?viewer_id=110412772419214)
 * [Moderate conversations about Good Deeds](http://developers.facebook.com/tools/comments/?id=110412772419214)
 
 ### from Javascript
