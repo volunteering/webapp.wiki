@@ -1,4 +1,4 @@
-## Facebook Integration
+## facebook integration
 
 We are [facebook App](https://developers.facebook.com/apps/110412772419214/) 110412772419214
 
@@ -29,3 +29,7 @@ We might use [Backbone.js](http://backbonejs.org/) as our [Model-View-Controller
 - [Offline local storage](/ask11/backbone-offline) (because mobiles are not always connected to the Internet)
 - [Infinite scrolling lists](/wyuenho/backbone-pageable)
 - [Parse](/ParsePlatform/Todo)
+
+### Alternatives to evaluate
+
+Maybe we could use [Disqus](http://disqus.com/for-websites/awesome-ux) for our conversations instead?
