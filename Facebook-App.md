@@ -22,7 +22,7 @@ Good [Javascript SDK](https://developers.facebook.com/docs/reference/javascript/
 * [Example game](https://developers.facebook.com/docs/tutorials/canvas-games/)
 * [Video tour](https://developers.facebooklive.com/videos/59/publishing-open-graph-actions-using-the-javascript-sdk) of [Simon's Food App](/sicross/Simon-s-Food-App)
 * [Comprehensive working example](/fbsamples/web-hackbook)
-
+* [Video presentation of the Object API](https://developers.facebooklive.com/videos/340/mobile-devcon-new-york-implementing-open-graph-with-the-object-api)
 We might use [Backbone.js](http://backbonejs.org/) as our [Model-View-Controller (MVC)](http://todomvc.com/) so all these seem like they could be useful:
 - [Intro to backbone worked examples](/timruffles/backbone-ga-class)
 - [Backbone.API.Facebook](/backbone-api/facebook)
