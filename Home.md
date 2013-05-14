@@ -5,7 +5,8 @@
 > by matching things to do with people to do them
 
 * [See our 2-minute presentation](https://docs.google.com/presentation/d/1u3fmOotVN-4SkLnQbPnhAAPBHclD-tHWHtCn1HUEjmU/pub?start=false&loop=false&delayms=5000)
-* [Read the 2-page business case](https://docs.google.com/document/d/1QjoUJlIGHWEpaBh0ECT09W9JrpBfVXuNE-lzrTAmyAQ/pub)
+* [Read the 3-page business case](https://docs.google.com/document/d/1QjoUJlIGHWEpaBh0ECT09W9JrpBfVXuNE-lzrTAmyAQ/pub)
+* Dive into the [[Requirements]] Document
 
 It's being built by volunteers during summer 2013 for soft-launch in [student communities](http://studenthubs.org/xwiki/bin/view/Main/Local+Hubs) in October 2013. We are also aware of these organisations that might get involved:
 * [Open Data Institute](http://www.theodi.org/) to advise on federated search
