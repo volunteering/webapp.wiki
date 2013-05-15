@@ -1,8 +1,10 @@
 ## Welcome to InspiredCity development
 
 > _[Farmville](http://farmville.com/) in real life_ -
-> an [HTML5](/h5bp/html5-boilerplate) [webapp](/Ask11/backbone.offline) to encourage hyperlocal volunteering in local communities
+> an [HTML5](/h5bp/html5-boilerplate) webapp to encourage hyperlocal volunteering in local communities
 > by matching things to do with people to do them
+> ***
+
 
 * [See our 2-minute presentation](https://docs.google.com/presentation/d/1u3fmOotVN-4SkLnQbPnhAAPBHclD-tHWHtCn1HUEjmU/pub?start=false&loop=false&delayms=5000)
 * [Read the 3-page business case](https://docs.google.com/document/d/1QjoUJlIGHWEpaBh0ECT09W9JrpBfVXuNE-lzrTAmyAQ/pub)
