@@ -1,4 +1,4 @@
-## Welcome to InspiredCity development
+## ![](/volunteering/webapp/raw/gh-pages/apple-touch-icon-72x72-precomposed.png) Welcome to InspiredCity development
 
 > ***[Farmville](http://farmville.com/) in real life*** -
 > a [[Web App]] to encourage hyperlocal volunteering in local communities
