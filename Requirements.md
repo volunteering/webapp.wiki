@@ -33,7 +33,7 @@ People have spare time that is often filled with activities like watching TV, pl
 
 2.3.1. As well as the hyper-local list of proposed events we are a platform for conversations about proposed events by identifiable individuals and organisations.
 
-2.3.2. Logging in with your Facebook identity enables your involvement with an event to be shared on your social media news feed and for you to see and interact with the full content of our app from within Facebook. This increases the visibility of our app as a source of fun things to do and also encourages volunteers to share the specific good things that they are doing with their friends, further promoting their feel-good return from making a difference.
+2.3.2. Logging in with your [Facebook](http://www.huffingtonpost.com/2013/05/21/teens-facebook-pew-study_n_3313812.html) identity enables your involvement with an event to be shared on your social media news feed and for you to see and interact with the full content of our app from within Facebook. This increases the visibility of our app as a source of fun things to do and also encourages volunteers to share the specific good things that they are doing with their friends, further promoting their feel-good return from making a difference.
 
 > 2.3.3. It also benefits from login with a Twitter ID, Qzone ID, Sina-Webio ID, etc..., enabling your involvement with an event to be shared on other social media news feeds.
 
@@ -53,4 +53,3 @@ Similarly, our goal is to inspire people to actually **do** real good things wit
 
 ### 2.5. Architecture
 ![Architecture](https://docs.google.com/document/d/1QjoUJlIGHWEpaBh0ECT09W9JrpBfVXuNE-lzrTAmyAQ/pubimage?id=1QjoUJlIGHWEpaBh0ECT09W9JrpBfVXuNE-lzrTAmyAQ&image_id=1scQFYHR1S8sU28j-9A0hxoxo7kwNjMftQVStnQ)
-
