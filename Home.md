@@ -13,7 +13,9 @@ It's being built by volunteers during summer 2013 for soft-launch in [student co
 * [Open Data Institute](http://www.theodi.org/) to advise on federated search
 * [Nesta](http://www.nesta.org.uk/areas_of_work/public_services_lab/giving_and_social_action/csa_innovationfund), who funded [#WeWillGather](http://www.wewillgather.co.uk/volunteer-projects#simpleContained2) and are [looking for a new owner](http://www.youthnet.org/2013/03/information-about-do-it-transfer-process/) for the [Do-it](http://www.do-it.org.uk/search/opportunities?unit=km&distance=2&location=South+Kensington) [database](http://www.youthnet.org/wp-content/uploads/2013/03/Overview-of-Do-it.pdf) and app. We missed out on funding from their [hyper-local theme](http://www.nesta.org.uk/areas_of_work/creative_economy/destination_local) or [Social Action Innovation Fund](http://www.nesta.org.uk/areas_of_work/public_services_lab/giving_and_social_action/csa_innovationfund).
 
-### Contribute
+This is a big deal. 20% of the UK national health budget is spent on mental health and many problems start with depression, often caused by loneliness or a lack of purpose.
+
+### Please contribute
 * We're a [[Facebook App]] targeting Facebook users on the web, on mobile web and might use PhoneGap to allow the mobile [[Web App]] to persist better in the background and accept push notifications.
 * See our current projects in the [Milestones](/volunteering/webapp/issues/milestones) and add your own
 * Clone the code from `git@github.com:volunteering/webapp.git`
