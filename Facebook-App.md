@@ -27,6 +27,7 @@ Good [Javascript SDK](https://developers.facebook.com/docs/reference/javascript/
 
 
 We might use [Backbone.js](http://backbonejs.org/) as our [Model-View-Controller (MVC)](http://todomvc.com/) so all these seem like they could be useful:
+- [Tutorial](https://leanpub.com/rapid-prototyping-with-js/read)
 - [Intro to backbone worked examples](/timruffles/backbone-ga-class)
 - [Backbone.API.Facebook](/backbone-api/facebook)
 - [Offline local storage](/ask11/backbone-offline) (because mobiles are not always connected to the Internet)
