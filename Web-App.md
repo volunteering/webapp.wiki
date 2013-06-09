@@ -1,7 +1,7 @@
 ## Approach
 - Write only [HTML5](/h5bp/html5-boilerplate), [CSS and Javascript](http://vanillawebdiet.com/#foundation).
 - [Write fast, memory-efficient Javascript](http://coding.smashingmagazine.com/2012/11/05/writing-fast-memory-efficient-javascript/).
-- Offline use localstorage (and JSON for non-string objects) to cache recent content.
+- Offline use localstorage (and JSON for non-string objects) to cache recent content. Or [Lawnchair](http://brian.io/lawnchair/) works on more platforms?
 - Use [mobile web best practices](http://mobilewebbestpractices.com/).
 - [xui](http://xuijs.com/) or [zepto](http://zeptojs.com/) are *noticeably faster* than [jQuery](http://jquery.org/) + [Underscore](http://underscorejs.org/) + [Backbone](http://backbonejs.org/). [Bootstrap](http://twitter.github.io/bootstrap/) is also too heavy for mobiles.
 - Try out [Appery](http://appery.io/appbuilder/) and [Intel XDK](http://www.html5dev-software.intel.com/).
