@@ -55,31 +55,46 @@ Similarly, our goal is to inspire people to actually **do** real good things wit
 
 ### 3.5. Analytics
 
-3.5.1. The following [AARRR 'pirate' metrics](http://www.slideshare.net/dmc500hats/startup-metrics-for-pirates-long-version) are metered in [Google Analytics](https://www.google.com/analytics/web/):
+3.5.1. The following [actionable metrics](http://www.slideshare.net/dmc500hats/startup-metrics-for-pirates-long-version) are metered in [Google Analytics](https://www.google.com/analytics/web/):
 
 5.3.1.1. __Acquisitions__ (referral mechanisms are distinguished and recorded as best as possible)
 
 1. new visitor's first visit to app
+2. search for events at a specific location (locations are recorded too)
 
 5.3.1.2. __Activations__
 
-1. search for events at a specific location (locations are recorded too)
+1. Views details of an event
+2. login with facebook
+3. votes 'like' for an event
+4. sends an event to a friend
 
 5.3.1.3. __Retention__ (referral mechanism is recorded as best as possible)
 
 1. returning visitor coming back
 2. visitor returning more than one time in one month
-3. login with facebook
 
 5.3.1.4. __Referral__
 
-1. votes 'like' for an event
-2. sends an event to a friend
+1. new user from a friend's like of an event
+2. new user from a friend's new event posting story
+3. new user who was explicitly sent an event by a friend
 
 5.3.1.5. __Revenue__, which we define as __social good contributed__. Locations of these events are recorded.
 
 1. comments on an event
-2. attends an event
-3. submits a new event
+2. submits a new event
+3. attends an event
 
-> 3.5.2. Offline event metrics (such as a comment or new event composed on an underground train) are also recorded as soon as the event itself is synchronised.
+5.3.1.6. __Pain__, which is where we have to spend time moderating behaviour
+
+1. event created by them is removed by a moderator
+2. comment from them is removed by a moderator 
+
+5.3.2. We track the journeys of these cohorts distinctly:
+
+1. individual volunteers
+2. institutions & organisations (eg local councils and charities)
+3. local businesses
+
+> 3.5.3. Offline event metrics (such as a comment or new event composed on an underground train) are also recorded as soon as the event itself is synchronised.
