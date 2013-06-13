@@ -55,7 +55,7 @@ Similarly, our goal is to inspire people to actually **do** real good things wit
 
 ### 3.5. Analytics
 
-3.5.1. The following AARRR 'pirate' metrics are metered in [Google Analytics](https://www.google.com/analytics/web/):
+3.5.1. The following [AARRR 'pirate' metrics](http://www.slideshare.net/dmc500hats/startup-metrics-for-pirates-long-version) are metered in [Google Analytics](https://www.google.com/analytics/web/):
 
 5.3.1.1. __Acquisitions__ (referral mechanisms are distinguished and recorded as best as possible)
 
