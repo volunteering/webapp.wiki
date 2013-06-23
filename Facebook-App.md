@@ -33,7 +33,7 @@ We might use [Backbone.js](http://backbonejs.org/) as our [Model-View-Controller
 - [Offline local storage](/ask11/backbone-offline) (because mobiles are not always connected to the Internet)
 - [Infinite scrolling lists](/wyuenho/backbone-pageable)
 - [bidirectional DOM bindings](/theironcook/Backbone.ModelBinder)
-- [Parse](/ParsePlatform/Todo)
+- [Parse](/ParsePlatform/Todo) - one of the best [Backend-as-a-Service](http://www.raywenderlich.com/20482/how-to-choose-the-best-backend-provider-for-your-ios-app-parse-vs-stackmob-vs-appcelerator-cloud-and-more)s
 
 ## Alternatives to evaluate
 
