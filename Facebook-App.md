@@ -1,6 +1,7 @@
 ## facebook integration
 
-We are [facebook App](https://developers.facebook.com/apps/110412772419214/) appId =```110412772419214```
+We are [facebook App](https://developers.facebook.com/apps/110412772419214/) appId =```110412772419214```.
+[Facebook demographics](http://chinwag.com/blogs/kat-kardamaki/facebook-value) still seem to be the best match for a UK audience.
 
 We use [facebook](https://developers.facebook.com/docs/reference/api/) to
 [oAuth users](https://developers.facebook.com/docs/authentication),
@@ -39,3 +40,5 @@ We might use [Backbone.js](http://backbonejs.org/) as our [Model-View-Controller
 
 - Maybe we could use [Disqus](http://disqus.com/for-websites/awesome-ux) for our conversations instead?
 - [Programmable Web](http://www.programmableweb.com/api/facebook-graph) lists lots of other APIs
+
+![Facebook demographics 2013](http://chinwag.com/files/facebook-infographicedit.png)
