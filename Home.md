@@ -10,6 +10,7 @@
 3. Dive into the [[Requirements]] Document
 
 We're looking for volunteers (maybe [UK student projects](http://sustainablesocietynetwork.net/open-call-submissions/)?) to build it for soft-launch in [student communities](http://studenthubs.org/xwiki/bin/view/Main/Local+Hubs). We are also aware of these organisations that we hope might get involved:
+* DTI [Future Cities Catapult](https://futurecities.catapult.org.uk/)
 * [Open Data Institute](http://www.theodi.org/) to advise on federated search
 * [Nesta](http://www.nesta.org.uk/areas_of_work/public_services_lab/giving_and_social_action/csa_innovationfund), who funded [#WeWillGather](http://www.wewillgather.co.uk/volunteer-projects#simpleContained2) and are [looking for a new owner](http://www.youthnet.org/2013/03/information-about-do-it-transfer-process/) for the [Do-it](http://www.do-it.org.uk/search/opportunities?unit=km&distance=2&location=South+Kensington) [database](http://www.youthnet.org/wp-content/uploads/2013/03/Overview-of-Do-it.pdf) and app. We missed out on funding from their [hyper-local theme](http://www.nesta.org.uk/areas_of_work/creative_economy/destination_local) or [Social Action Innovation Fund](http://www.nesta.org.uk/areas_of_work/public_services_lab/giving_and_social_action/csa_innovationfund).
 
