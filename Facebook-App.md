@@ -1,7 +1,7 @@
 ## facebook integration
 
 We are [facebook App](https://developers.facebook.com/apps/110412772419214/) appId =```110412772419214```.
-[Facebook demographics](http://chinwag.com/blogs/kat-kardamaki/facebook-value) still seem to be the best match for a UK audience.
+[Facebook demographics](http://chinwag.com/blogs/kat-kardamaki/facebook-value) still seem to be the best match for a UK audience even if it [doesn't reach school-kids as much](http://mashable.com/2013/08/11/teens-facebook/).
 
 We use [facebook](https://developers.facebook.com/docs/reference/api/) to
 [oAuth users](https://developers.facebook.com/docs/authentication),
