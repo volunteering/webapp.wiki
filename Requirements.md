@@ -48,7 +48,7 @@ People have spare time that is often filled with activities like watching TV, pl
 
 > 3.4.1. A reputation build in the community will, like [eBay feedback ratings](http://myworld.ebay.co.uk/rfinean), indicate trustworthiness of individuals to help others assess if someone is likely to turn up or let them down. Your social rating will increase through your attendance to the events, the events you organise and contributions you make.
 
-> 3.4.2. Building your reputation in the community is part of the “gamification” of the app. A successful model of social gaming on Facebook is [Farmville](http://farmville.com/), essentially encouraging [30M people every month](http://www.appdata.com/facebook_apps) to do virtual good deeds for each other in a virtual world:  
+> 3.4.2. Building your reputation in the community is part of the “gamification” of the app. A successful model of social [[game]]s on Facebook is [Farmville](http://farmville.com/), essentially encouraging [30M people every month](http://www.appdata.com/facebook_apps) to do virtual good deeds for each other in a virtual world:  
 ![Farmville](https://docs.google.com/document/d/1QjoUJlIGHWEpaBh0ECT09W9JrpBfVXuNE-lzrTAmyAQ/pubimage?id=1QjoUJlIGHWEpaBh0ECT09W9JrpBfVXuNE-lzrTAmyAQ&image_id=1EaFT8ay9oDm__EGrmSpq9inWiPrItrFNy-9j0Q)  
 Similarly, our goal is to inspire people to actually **do** real good things with real people in the real world.
 
