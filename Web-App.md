@@ -12,7 +12,7 @@
 - Desktop browsers as
   - a website
   - a Facebook canvas (or page tab) (that [awkwardly is always requested as a POST](http://facebook.stackoverflow.com/questions/10588267/facebook-app-within-canvas-facebook-treats-gets-as-posts))
-- iOS 4.3+, Android, BlackBerry & Windows Phone/RT tablet & phone browsers (with a manifest to ensure optimal caching)
+- iOS 4.3+, Android, BlackBerry 7 & Windows Phone/RT tablet & phone browsers (with a manifest to ensure optimal caching)
 - [PhoneGap](http://build.phonegap.com/) [WebView](http://maxogden.com/building-webview-applications.html)
 - [Remote debug console for mobile testing](http://jsconsole.com/)
 - http://caniuse.com/#feat=json
